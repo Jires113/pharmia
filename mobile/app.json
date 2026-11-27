@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "PharmIA",
+    "slug": "pharmia",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "cm.pharmia.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "PharmIA utilise la caméra pour scanner les boîtes de médicaments."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "PharmIA utilise la caméra pour photographier les boîtes de médicaments."
+        }
+      ]
+    ],
+    "scheme": "pharmia"
+  }
+}
